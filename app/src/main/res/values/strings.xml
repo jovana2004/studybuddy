@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Buddy</string>
+    <string name="my_subjects">Moji predmeti</string>
+    <string name="add_subject">Dodaj predmet</string>
+    <string name="subject_name_hint">Naziv predmeta</string>
+    <string name="add">Dodaj</string>
+    <string name="cancel">Otkaži</string>
+    <string name="empty_name_error">Naziv predmeta ne može biti prazan</string>
+    <string name="total_time">Ukupno vrijeme učenja: %1$d min</string>
+    <string name="session_history">Istorija sesija</string>
+    <string name="start_session">Započni fokus sesiju</string>
+    <string name="delete_subject">Obriši predmet</string>
+    <string name="minutes_format">%1$d min</string>
+    <string name="start_timer">Start</string>
+    <string name="cancel_timer">Prekini sesiju</string>
+    <string name="session_ready">Spremno za učenje</string>
+    <string name="session_in_progress_status">Sesija u toku… fokus!</string>
+    <string name="session_cancelled">Sesija je prekinuta</string>
+    <string name="session_finished">Sesija je završena! Bravo!</string>
+    <string name="session_finished_text">Završena je fokus sesija za predmet %1$s</string>
+    <string name="session_in_progress">Fokus sesija: %1$s</string>
+    <string name="time_left">Preostalo vrijeme: %1$s</string>
+    <string name="notification_channel_name">Fokus sesije</string>
+    <string name="notification_denied">Bez dozvole nećete dobiti obavještenje o završetku sesije</string>
+    <string name="quote_loading">Učitavanje citata…</string>
+    <string name="quote_error">Greška pri učitavanju citata.</string>
+    <string name="no_connection_quote">Nema internet konekcije – citat nije učitan.</string>
+    <string name="share_quote">Podijeli</string>
+    <string name="refresh_quote">Novi citat</string>
+    <string name="settings">Podešavanja</string>
+    <string name="session_duration_label">Trajanje fokus sesije (u minutima):</string>
+    <string name="session_duration_hint">npr. 25</string>
+    <string name="save">Sačuvaj</string>
+    <string name="settings_saved">Podešavanja su sačuvana</string>
+    <string name="duration_error">Unesite trajanje između 1 i 180 minuta</string>
+</resources>
