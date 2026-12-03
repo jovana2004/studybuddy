@@ -28,6 +28,10 @@ Android aplikacija za praćenje fokusiranih sesija učenja, organizovana po pred
 - `StudyRepository.java` — Repozitorijum koji spaja DAO sloj
 
 ## Pokretanje
+Projekat je razvijen u Android Studiju. Za pokretanje je potreban Android Studio (Electric Eel ili noviji) i emulator ili fizički uređaj sa API 24+.
+
+## Autor
+Jovana Stevanović
 1. Kloniraj repozitorijum:
    ```bash
    git clone https://github.com/jovana2004/studybuddy.git
